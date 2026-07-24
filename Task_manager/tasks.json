@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "Task 1",
+    "completed": false,
+    "due_date": "2026-07-26T00:11:16.3384702+05:30"
+  },
+  {
+    "id": 2,
+    "title": "Task 2",
+    "completed": true,
+    "due_date": "2026-07-27T00:11:16.3384702+05:30"
+  }
+]
