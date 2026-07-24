@@ -10,5 +10,11 @@
     "title": "Task 2",
     "completed": true,
     "due_date": "2026-07-27T00:11:16.3384702+05:30"
+  },
+  {
+    "id": 3,
+    "title": "New Task",
+    "completed": false,
+    "due_date": "2026-07-27T00:43:23.666165+05:30"
   }
 ]
